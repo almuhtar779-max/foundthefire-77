@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Foundthefire</title>
+<meta name="description" content="Aplikasi menulis dan membaca buatan sendiri untuk Android. Unduh APK dan perbarui kapan pun Anda mau.">
+<style>
+  :root {
+    --malam: #161a2a;
+    --abu: #c4c7d4;
+    --kertas: #f1ece2;
+    --bara: #e8963c;
+    --garis: #2c3249;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+
+  * { box-sizing: border-box; }
+
+  html {
+    background: var(--malam);
+    color: var(--abu);
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    font: 1.0625rem/1.65 var(--sans);
+  }
+
+  /* Satu-satunya hiasan: cahaya api di dasar halaman. */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: auto 0 0 0;
+    height: 55vh;
+    background: radial-gradient(60% 70% at 50% 100%, rgba(232, 150, 60, 0.24), transparent 72%);
+    pointer-events: none;
+    z-index: 0;
+    animation: nyala 7s ease-in-out infinite alternate;
+  }
+
+  @keyframes nyala {
+    from { opacity: 0.7; }
+    to   { opacity: 1; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    body::before { animation: none; }
+  }
+
+  main {
+    position: relative;
+    z-index: 1;
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: 4rem 1.5rem 7rem;
+  }
+
+  h1 {
+    margin: 0 0 1.25rem;
+    font: 600 clamp(2.75rem, 12vw, 4.75rem)/1 var(--serif);
+    letter-spacing: -0.02em;
+    color: var(--kertas);
+  }
+
+  .pembuka {
+    margin: 0 0 3.5rem;
+    max-width: 30rem;
+    font-size: 1.25rem;
+    color: #dcd7cc;
+  }
+
+  h2 {
+    margin: 0 0 0.4rem;
+    font: 600 1.5rem/1.25 var(--serif);
+    color: var(--kertas);
+  }
+
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .aplikasi {
+    padding: 1.6rem 0;
+    border-top: 1px solid var(--garis);
+  }
+
+  .aplikasi:last-child {
+    border-bottom: 1px solid var(--garis);
+  }
+
+  .aplikasi p {
+    margin: 0 0 1rem;
+    max-width: 32rem;
+  }
+
+  .unduh {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 1.15rem;
+    border-radius: 6px;
+    background: var(--bara);
+    color: #1b1209;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .unduh:hover { background: #f0a653; }
+
+  a:focus-visible {
+    outline: 3px solid var(--kertas);
+    outline-offset: 3px;
+  }
+
+  .catatan {
+    margin-top: 3.5rem;
+  }
+
+  .catatan h2 {
+    font-size: 1.25rem;
+  }
+
+  .catatan p {
+    margin: 0 0 1rem;
+    max-width: 32rem;
+  }
+
+  footer {
+    margin-top: 3rem;
+    font-size: 0.9rem;
+    color: #8b90a3;
+  }
+
+  footer a { color: var(--abu); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Foundthefire</h1>
+  <p class="pembuka">Aplikasi menulis dan membaca buatan sendiri, dibuat di Termux untuk Android. Versi baru muncul di halaman unduhan. Perbarui kalau Anda mau.</p>
+
+  <ul>
+    <li class="aplikasi">
+      <h2>GLOTH Foundation</h2>
+      <p>Aplikasi pertama. Nyaman dipakai untuk membaca buku.</p>
+      <a class="unduh" href="https://github.com/almuhtar779-max/foundthefire-77/releases">Unduh GLOTH Foundation</a>
+    </li>
+    <li class="aplikasi">
+      <h2>G-found</h2>
+      <p>Tempat catatan, buku terjemahan, dan menulis. Bisa mengekspor dan mengimpor PDF, DOCX, dan TXT.</p>
+      <a class="unduh" href="https://github.com/almuhtar779-max/foundthefire-77/releases">Unduh G-found</a>
+    </li>
+    <li class="aplikasi">
+      <h2>Naskah</h2>
+      <p>Untuk mengelola banyak naskah. Satu editor sanggup menampung ratusan ribu kata tanpa lemot.</p>
+      <a class="unduh" href="https://github.com/almuhtar779-max/foundthefire-77/releases">Unduh Naskah</a>
+    </li>
+  </ul>
+
+  <section class="catatan">
+    <h2>Cara memasang</h2>
+    <p>Di halaman unduhan, buka rilis paling atas, lalu ketuk berkas berakhiran .apk milik aplikasi yang Anda mau.</p>
+    <p>Karena dipasang dari luar Play Store, Android akan meminta izin memasang dari sumber ini. Izinkan untuk peramban atau pengelola berkas yang Anda pakai, lalu lanjutkan pemasangan.</p>
+    <p>Untuk memperbarui, unduh versi yang lebih baru dan pasang di atas yang lama.</p>
+  </section>
+
+  <footer>
+    <a href="https://github.com/almuhtar779-max/foundthefire-77/releases">Semua versi dan catatan perubahan</a>
+  </footer>
+</main>
+</body>
+</html>
